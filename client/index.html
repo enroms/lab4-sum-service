@@ -58,7 +58,7 @@
                 // Формирование URL с query-параметрами
                 const API_URL = (location.hostname === 'localhost' || location.hostname === '')
                     ? 'http://localhost:3000'
-                    : 'https://ВАШ-СЕРВІС.onrender.com';
+                    : 'https://sum-server-yefimova.onrender.com';
                 const url = `${API_URL}/sum?a=${encodeURIComponent(a)}&b=${encodeURIComponent(b)}`;                // Выполнение GET-запроса к серверу
                 const response = await fetch(url);
                 // Парсинг ответа в формате JSON
